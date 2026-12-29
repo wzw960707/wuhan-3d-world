@@ -1,0 +1,23 @@
+{
+  "name": "wuhan-3d-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/life.mjs tests/round3.mjs tests/round4.mjs tests/round5.mjs tests/round6.mjs tests/round7.mjs tests/round8.mjs tests/round9.mjs tests/round10.mjs tests/round11.mjs tests/round12.mjs tests/round13.mjs tests/round14.mjs tests/round15.mjs tests/round16.mjs tests/round17.mjs tests/round18.mjs tests/round19.mjs && node tests/smoke.mjs",
+    "test:performance": "node tests/performance.mjs",
+    "test:full": "npm test -- full && node tests/smoke.mjs touch",
+    "test:playback": "node tests/playback.mjs"
+  },
+  "dependencies": {
+    "lucide": "^0.544.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "vite": "7.3.8"
+  }
+}

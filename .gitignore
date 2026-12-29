@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.npm-cache/
+.npmrc
+.codex-*
+.auto-*
+.cinema-*
+.living-*
+.pirten-*
+.handoff-*
+.pipeline-*
+.preview.log
+.resume-*
+__pycache__/
+HANDOFF.md
+.DS_Store
+test-results/
